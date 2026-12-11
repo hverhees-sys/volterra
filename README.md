@@ -18,5 +18,4 @@ De website van Volterra Tyres. Alles in de map `public` staat live op https://vo
 ## Goed om te weten
 
 - De site laadt niets van buiten: geen Google Fonts, geen trackers, geen cookies. `public/_headers` staat dat ook niet toe. Komt er iets van buiten bij, zoals statistieken, pas dan de regel `Content-Security-Policy` in dat bestand aan.
-- Beelden van de band zijn impressies en dragen het label "Impressie", tot de band er echt is.
 - Zoekmachines krijgen de Nederlandse tekst; bezoekers krijgen de taal van hun browser en kunnen wisselen.
