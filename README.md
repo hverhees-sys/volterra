@@ -5,8 +5,9 @@ De website van Volterra Tyres. Alles in de map `public` staat live op https://vo
 ## Zo werkt het
 
 - De site is één pagina: `public/index.html`, met de foto's in `public/img/` en het lettertype in `public/fonts/`.
-- Cloudflare Pages zet elke wijziging op de branch `main` automatisch live. Er is geen build-stap: de map `public` wordt geplaatst zoals hij is.
-- Elke andere branch krijgt van Cloudflare een eigen voorbeeldadres. Handig om iets eerst te bekijken.
+- De site draait bij Cloudflare als Worker `volterra-tyres`, met alleen losse bestanden. Er is geen build-stap: de map `public` wordt geplaatst zoals hij is.
+- `wrangler.jsonc` vertelt Cloudflare welke map de site is en welke pagina bezoekers zien bij een adres dat niet bestaat. De naam in dat bestand moet gelijk blijven aan de naam van de Worker.
+- Is deze repository in Cloudflare aan de Worker gekoppeld (Settings, Builds), dan zet Cloudflare elke wijziging op de branch `main` automatisch live. Zonder die koppeling upload je de map `public` zelf in het dashboard, via New deployment.
 
 ## Aanpassen
 

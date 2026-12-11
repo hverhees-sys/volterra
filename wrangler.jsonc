@@ -1,0 +1,11 @@
+// Instellingen voor Cloudflare Workers. De site bestaat alleen uit de bestanden in de map public.
+// "name" moet gelijk zijn aan de naam van de Worker in Cloudflare, anders mislukt het publiceren.
+{
+  "name": "volterra-tyres",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
